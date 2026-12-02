@@ -152,7 +152,7 @@ You can also create your own account from the **Register** page.
 
 ## Author
 
-**RANA YASHKUMAR**
-Email: (ranay6342@gmail.com)
-GitHub: (https://github.com/Itzyash242)
-
+Name: **RANA YASHKUMAR**
+Email: ranay6342@gmail.com
+GitHub: https://github.com/Itzyash242
+Linkdin: https://www.linkedin.com/in/rana-yashkumar-81107b42b
