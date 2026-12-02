@@ -79,7 +79,7 @@ teamhub/
 
 ### Steps
 
-1. **Copy the project** into your web server folder, for example `C:\xampp\htdocs\teamhub\`.
+1. **Copy the project** into your web server folder, for example `C:\xampp\htdocs\testingphp\`.
 2. **Start** Apache and MySQL from the XAMPP control panel.
 3. **Import the database**
    - Open `http://localhost/phpmyadmin`
