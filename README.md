@@ -65,7 +65,7 @@ teamhub/
 ├── dbconfig.php       # Database connection
 ├── style.css          # Stylesheet
 ├── testdata.sql       # Database schema and sample data
-└── screenshots/       # Images used in this README
+
 ```
 
 ---
@@ -75,7 +75,7 @@ teamhub/
 ### Requirements
 - PHP 8.0 or higher
 - MySQL 5.7+ or MariaDB
-- Apache (XAMPP, WAMP, MAMP or LAMP)
+- Apache (XAMPP, MySQL)
 
 ### Steps
 
@@ -87,9 +87,9 @@ teamhub/
    - This creates the `testdata` database with the `login1` and `employee` tables.
 4. **Check the database settings** in `dbconfig.php`:
    ```php
-   $con = mysqli_connect("localhost", "root", "", "testdata");
+   $con = mysqli_connect("localhost", "root", "", "testingphp");
    ```
-5. **Open the app:** `http://localhost/teamhub/`
+5. **Open the app:** `(http://localhost/testingphp/)`
 
 ---
 
@@ -152,13 +152,7 @@ You can also create your own account from the **Register** page.
 
 ## Author
 
-**Your Name**
-Email: your.email@example.com
-GitHub: github.com/your-username
-LinkedIn: linkedin.com/in/your-profile
+**RANA YASHKUMAR**
+Email: (ranay6342@gmail.com)
+GitHub: (https://github.com/Itzyash242)
 
----
-
-## License
-
-This project is for educational and portfolio purposes.
